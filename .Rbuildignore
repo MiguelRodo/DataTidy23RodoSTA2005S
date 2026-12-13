@@ -27,4 +27,5 @@
 ^docs/
 ^docs$
 # End of projr section
-
+^AGENTS\.md$
+^\.agents$
